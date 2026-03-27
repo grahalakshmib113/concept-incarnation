@@ -1,0 +1,6 @@
+{
+  "prompt": "Aerial drone photography, looking straight down, golden hour sunlight casting long shadows across a large green lawn between two stone wall openings — a worn dirt footpath connects them, but instead of cutting straight across, it winds and zigzags in an absurdly overcomplicated route, looping and curving sharply around every small pebble, dry leaf, and bare patch of earth scattered across the grass, as if each minor obstacle was permanently memorized into the route. The straight-line distance between the two openings is obvious and unmarked green grass. A third stone opening sits slightly off to one side — clearly reachable — but the worn path completely ignores it, passing nearby without deviation. The surrounding grass is lush, the dirt patches the path curves around are small and random. Photorealistic, shot on drone camera, high detail, no people.",
+  "model": "DALL-E 3",
+  "concept": "overfitting",
+  "metaphor": "A footpath zigzagging around every pebble and bare patch instead of going straight — memorizing noise rather than learning the true route, and ignoring a reachable third gate entirely."
+}
